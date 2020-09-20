@@ -1,1 +1,3 @@
-MIF file python support.
+_pymex.mif_ module provides a simple API for accessing information stored in HUPO-PSI XML (MIF) files. 
+It currently supports all features of MIF 2.5.4 format and the features of MIF 3.0.0 that are used in
+the files distributed by the members of IMEx Consortium.      
