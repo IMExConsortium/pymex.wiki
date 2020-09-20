@@ -1,0 +1,1 @@
+_pymex.xml_ module implements a generic, configurable XML serializer/deserializer.
