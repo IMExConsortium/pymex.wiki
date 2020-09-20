@@ -1,1 +1,1 @@
-# pymex.mif
+MIF file python support.
