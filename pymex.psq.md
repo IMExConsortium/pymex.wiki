@@ -1,0 +1,1 @@
+_pymex.psq_ module provides access to records available from public PSICQIC servers.
