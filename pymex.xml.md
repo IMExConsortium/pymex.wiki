@@ -16,6 +16,7 @@ of local element indexes at the parse time.
      rec = pymex.xml.XmlRecord( config )
      rec.parseXml( filename, 'mif254' )
      recDom = rec.toXml( 'mif254' )
+     
      print( ET.tostring(recDom,pretty_print=True).decode("utf-8") )
 
 ### Configuration file format
