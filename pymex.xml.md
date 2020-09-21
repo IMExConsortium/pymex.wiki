@@ -1,4 +1,4 @@
-_`pymex.xml`_ module implements a generic, configurable XML serializer/deserializer. Foreach supported 
+_`pymex.xml`_ module implements a generic, configurable XML serializer/deserializer. For each supported 
 XML file format it utilizes a pair of specification files to map between contents of XML-based record 
 and a nested, python dictionary-based data structure. The specification files provide means for 
 arbitrary conversion between XML element names and python dictionary keys and also for removal/creation
