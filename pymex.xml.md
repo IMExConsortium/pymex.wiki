@@ -5,3 +5,12 @@ arbitrary conversion between XML element names and python dictionary keys and al
 of XML elements conventionally used to group nested elements into lists. They also support internal 
 references to XML elements (as used throughout HUPO-PSI XML formats) and provide means for generation
 of local element indexes at the parse time.
+
+### Usage
+
+### Configuration file format
+* [deserializer (parser)](https://github.com/IMExConsortium/pymex/wiki/pymex.xml.deserializer)
+* [serializer](https://github.com/IMExConsortium/pymex/wiki/pymex.xml.serializer)
+
+
+
