@@ -6,8 +6,22 @@ and a nested, dictionary-based records and a set of classes, which provide simpl
 fields. 
 
 ### Usage
-    import pymex
-
-
-
+    from lxml import etree as ET
+    import pymex.mif
+ 
+    rec = pymex.mif.Record()
+    rec.parseMif( filename, 'mif254' )
+    recDom = rec.toMif( 'mif300' )
+ 
+    print( ET.tostring(recDom,pretty_print=True).decode("utf-8") )
+    for iteraction in rec.interactions:
+       print( "Interaction type:",interaction.type.label )
+       print( "Participant count:", len(interaction.participants))
+       for participant in interaction.participants:   
+          print(" Participant:",participant.interactor.label)
+          print("   Host:", participant.interactor.host.label)
 ### Methods
+
+
+
+
