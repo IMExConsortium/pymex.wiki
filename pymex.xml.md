@@ -10,8 +10,8 @@ of local element indexes at the parse time.
      from lxml import etree as ET
      import pymex
      
-     config = { "mif254": {"SERIAL_IN":"defParse254.json",
-                           "SERIAL_OUT":"defMif254.json" } }
+     config = { "mif254": {"IN":"defParse254.json",
+                           "OUT":"defMif254.json" } }
                 
      rec = pymex.xml.XmlRecord( config )
      rec.parseXml( filename, 'mif254' )
