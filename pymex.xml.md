@@ -8,7 +8,7 @@ and provide means for generation of local element indexes at the parse time.
 
 ### Usage
      from lxml import etree as ET
-     import pymex
+     import pymex.xml
      
      config = { "mif254": {"IN":"defParse254.json",
                            "OUT":"defMif254.json" } }
