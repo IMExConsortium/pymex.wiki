@@ -10,10 +10,10 @@ and provide means for generation of local element indexes at the parse time.
      from lxml import etree as ET
      import pymex.xml
      
-     config = { "mif254": {"IN":"defParse254.json",
+     myConfig = { "mif254": {"IN":"defParse254.json",
                            "OUT":"defMif254.json" } }
                 
-     rec = pymex.xml.XmlRecord( config = config )
+     rec = pymex.xml.XmlRecord( config = myConfig )
      rec.parseXml( filename, 'mif254' )
      recDom = rec.toXml( 'mif254' )
      
