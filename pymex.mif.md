@@ -4,3 +4,10 @@ the files distributed by the members of [the Imex Consortium](https://www.imexco
 [`pymex.xml`](https://github.com/IMExConsortium/pymex/wiki/pymex.xml) module to convert between MIF files 
 and a nested, dictionary-based records and a set of classes, which provide simplified access to record
 fields. 
+
+### Usage
+    import pymex
+
+
+
+### Methods
