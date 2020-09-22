@@ -20,6 +20,9 @@ fields.
        for participant in interaction.participants:   
           print(" Participant:",participant.interactor.label)
           print("   Host:", participant.interactor.host.label)
+
+### Data Model
+
 ### Methods
 
 
