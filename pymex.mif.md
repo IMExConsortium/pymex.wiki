@@ -33,6 +33,8 @@ as specified in a series of publications \[[Hermjakob2004](https://pubmed.ncbi.n
 ### Methods
 _`pymex.mif.Record.parseMif( file, ver='mif254')`_ - parses a mif file (possibly compressed), specified through a filename, URL or a file-like object. By default, MIF254 input is expected. Optional ver='mif300' argument should be used to parse MIF300 compliant files.    
 
+_`pymex.mif.Record.toMif( ver='mif254')`_ - returns DOM (xml) representation of the parsed file. A call to _toMif()_ that specifies MIF version different from the one used for parsing will result in format conversion. The elements not supported by the output format will be omitted.         
+
 ### Selected Properties
 
 Once parsed, a MIF file is converted into _`pymex.mif.Record`_ object providing a read-only access to all fields of individual
