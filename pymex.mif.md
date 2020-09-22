@@ -25,8 +25,9 @@ fields.
     print( ET.tostring(recDom,pretty_print=True).decode("utf-8") )
 
 ### Data Model
-Conventionally, each interaction record extracted from a MIF file describes a single experiment that supports 
-interaction between two or more molecules, as specified in a series of publications \[[Hermjakob2004](https://pubmed.ncbi.nlm.nih.gov/14755292/)\],
+Although more complicated use cases are possible, conventionally, each interaction record extracted 
+from a MIF file describes a single experiment that supports interaction between two or more molecules, 
+as specified in a series of publications \[[Hermjakob2004](https://pubmed.ncbi.nlm.nih.gov/14755292/)\],
 \[[Kerrien2012](https://pubmed.ncbi.nlm.nih.gov/17925023/)\], \[[Sivade-Dummossou2018](https://pubmed.ncbi.nlm.nih.gov/29642841/)\], which describes consecutive versions of the format. Currently,  _`pymex.mif`_ supports all elements of the MIF254 specification and these novel elements introduced by MIF300 that are used in the records released by the [Imex Consortium](https://www.imexconsortium.org/) and the [Complex Portal](https://www.ebi.ac.uk/complexportal).     
 
 ### Methods
