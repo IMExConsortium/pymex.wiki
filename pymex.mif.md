@@ -35,6 +35,9 @@ _`pymex.mif.Record.parseMif( file, ver='mif254')`_ - parses a mif file (possibly
 
 _`pymex.mif.Record.toMif( ver='mif254')`_ - returns DOM (xml) representation of the parsed file. A call to _toMif()_ that specifies MIF version different from the one used for parsing will result in format conversion. The elements not supported by the output format will be omitted.         
 
+_`pymex.mif.Interaction.expand( mode='spoke')`_ - returns a list of binary interactions generated through a binary expansion (spoke or matrix model) of multi-protein interaction.   
+
+
 ### Selected Properties
 
 Once parsed, a MIF file is converted into _`pymex.mif.Record`_ object providing a read-only access to all fields of individual
