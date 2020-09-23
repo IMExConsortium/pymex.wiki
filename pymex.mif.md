@@ -48,16 +48,24 @@ _`rec.interactions[<n>].interaction.type`_ - interaction type of the _n-th_ inte
 
 _`rec.interactions[<n>].interaction.imexid`_ - Imex Consortium identifier of the interaction (unique to the interaction-  experiment pair).  
 
-_`rec.interactions[<n>].interaction.source`_ - information about the bioinformatics resource (most often a database), which published the interaction record. Properties (label, name, xrefs, releasedate ) provide information about resource.   
+_`rec.interactions[<n>].interaction.source`_ - information about the bioinformatics resource (most often a database), which published the interaction record. Properties (label, name, xrefs, releasedate, attribs) provide information about the resource.   
 
 ###### Experiments
 
 _`rec.interactions[<n>].experiments`_ - a list of experiments (most often just one item long) that support _n-th_ 
-interaction. Properties (expmethod, hosts) provide access to the details of the experiment description.  
+interaction. Properties (method, hosts) provide access to the details of the experiment description.  
 
- _`rec.interactions[<n>].experiment`_ - a convenience property referring to the first (and most often the only) 
-experiment supporting _n-th_ interaction.     
+_`rec.interactions[<n>].experiment`_ - convenience property referring to the first (and most often the only) 
+experiment supporting _n-th_ interaction.
 
+_`rec.interactions[<n>].experiment.method`_ - interaction detection method. _`experiment.method`_ properties (label, name, xrefs, primaryRef, secondaryRef) provide full access to the corresponding controlled vocabulary term.     
+
+_`rec.interactions[<n>].experiment.hosts`_ - a list of interaction hosts.
+
+_`rec.interactions[<n>].experiment.host`_ - convenience property referring to the first (and most often the only) experiment host. Properties (label, name, taxid, xrefs, primaryRef, secondaryRef, cellType, compartment, tissue)  provide full access to hostorganism including, when available, information on tissue, cell type, and cellular compartment.     
+
+  _`experiment.method`_ properties (label, name, xrefs, primaryRef, secondaryRef) provide full access to the corresponding controlled vocabulary term.     
+   
 ###### Participants
 
 _`rec.interactions[<n>]participants`_ - a list of molecules participating in the _n-th_ interaction.
@@ -84,7 +92,7 @@ target ) of the _m-th_ molecule participating in the _n-th_ interaction. _`bioro
 ###### Features
 
 _`rec.interactions[<n>]participants[<m>].features`_ - a list of sequence features reported for a given
-participant. Properties (type, ranges, detmethod) provide full access to feature description as 
+participant. Properties (type, ranges, methods, attribs) provide full access to feature description as 
 specified in the  MIF specification.  
 
 
