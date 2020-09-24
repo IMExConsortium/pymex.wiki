@@ -18,6 +18,8 @@ Each element rule lists a series of storage rules, each applicable when a given 
 
 ###### Storage Rules
 
+Storage rules are composed of a series of key:value pairs that specify how to extract the value of the current element and where to store it.    
+
 | Rule Key     | Rule Value                 |Example           | Interpretation |          
 |---           | ---                        | ---              | ---            |
 | "complex"    | true\|false                | "complex":true   | If `true` store the value as a dictionary. Otherwise store it as a string. |
@@ -27,4 +29,3 @@ Each element rule lists a series of storage rules, each applicable when a given 
 |  "ikey"      | \"\<element name\"\|\"@\<attribute name\>\"    | "ikey":"@id" | Specifies the element or attribute to use as the index key.|
 |  "wrapper"   |  true\|false         |  "wrapper":true  | Skips the current element and directly processes its children.          |
 
-Storage rules are composed of a series of key:value pairs that specify how to extract the value of the current element and where to store it.    
