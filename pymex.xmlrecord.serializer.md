@@ -15,6 +15,8 @@ Only one namespace definition is allowed. "\*" denotes default (tag-less) namesp
 
 The root element definition specifies its name and, if needed, one or more attributes. Only one root element definition is allowed. 
 
-
-| ---             | ---                | ---     |
+###### Element Definition
+| Definition Name        | Definition Contents | Example |
+| ---                    | ---                | ---     |
+| "\<definition name\>"  | [\<child definition\>, ... ] | "source":[ {"value":"names", "type":"names"}, "source":[ {"value":"names", "type":"names"}, ...] |  
 
