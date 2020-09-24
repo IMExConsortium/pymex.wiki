@@ -25,7 +25,7 @@ Storage rules are composed of a series of key:value pairs that specify how to ex
 | "complex"    | true\|false                | "complex":true   | If `true` store the value as a dictionary. Otherwise store it as a string. |
 |  "name"      | "\<string\>"\|null         | "name":"host"    | If not `null`, use the string as the key to store the value of the element. Otherwise use element name. |               
 |  "store"     | "direct"\|"list"\|"index"  | "store":"list"   | `direct` - store as a single value, `list` - store as list entry, `index` - store  in dictionary, using ikey (below) as the key    |
-|  "reference" |  \"\<path\>\"\|null       | "reference":"/entrySet/entry/experimentList" | When set, the current value is retrieved from the a dictionary located at path using the current element value as the key. |
+|  "reference" |  \"\<path\>\"\|null       | "reference":"/entrySet/entry/experimentList" | When set, the current value is retrieved from the dictionary along the path using the value of the current element as the key. |
 |  "ikey"      | \"\<element name\"\|\"@\<attribute name\>\"    | "ikey":"@id" | Specifies the element or attribute to use as the index key.|
 |  "wrapper"   |  true\|false         |  "wrapper":true  | Skips the current element and directly processes its children.          |
 
