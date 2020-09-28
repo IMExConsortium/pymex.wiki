@@ -98,7 +98,10 @@ _`rec.interactions[<n>]participants[<m>].features`_ - a list of sequence feature
 participant. Properties (type, ranges, methods, attribs) provide full access to feature description as 
 specified in the  MIF specification.  
 
+### MIF Builder
 
+`pymex.mif.RecordBuilder().build( file )` takes as input a tab delimited description of the interaction
+records to return `pymex.mifRecord` ready to be serialized into _mif254_ or _mif300_ files.   
 
 
 
