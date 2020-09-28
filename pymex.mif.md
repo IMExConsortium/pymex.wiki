@@ -100,8 +100,8 @@ specified in the  MIF specification.
 
 ### MIF Builder
 
-`pymex.mif.RecordBuilder().build( file )` takes as input a tab delimited description of the interaction
-records to return `pymex.mifRecord` ready to be serialized into _mif254_ or _mif300_ files.   
-
-
+[`pymex.mif.RecordBuilder().build( file )`](https://github.com/IMExConsortium/pymex/wiki/pymex.mif.RecordBuilder) takes 
+as input a tab delimited description of the interaction records 
+[_tmif_](https://github.com/IMExConsortium/pymex/wiki/pymex.mif.RecordBuilder) to return `pymex.mifRecord` ready to be 
+serialized into _mif254_ or _mif300_ files.   
 
