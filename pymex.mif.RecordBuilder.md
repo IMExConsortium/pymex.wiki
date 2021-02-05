@@ -1,6 +1,6 @@
 ### TMIF Format
 
-TMIF is a tab-delimited format that supports a subset of the _mif254_ and _mif300_  XML features. It is sufficient to create Imex-compliant
+TMIF is a tab-delimited format that supports a subset of the _mif254_ and _mif300_  XML features, sufficient to create Imex-compliant
 interaction records. 
 TMIF files are composed of a series of lines. Each line starts with a keyword, which is followed by one or more tab-separated parameters. Each line either creates one of the top level record elements (_source_, _interaction_, _participant_), associates 
 records as originating from a publication identified by PubMedID (_pmid_) or provides additional annotation for the most recent element. Individual 
