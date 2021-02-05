@@ -20,8 +20,8 @@ and provide means for generation of local element indexes at the parse time.
      print( ET.tostring(recDom,pretty_print=True).decode("utf-8") )
 
 ### Configuration file format
-* [parser (deserializer)](https://github.com/IMExConsortium/pymex/wiki/pymex.xml.parser)
-* [serializer](https://github.com/IMExConsortium/pymex/wiki/pymex.xml.serializer)
+* [parser (deserializer)](https://github.com/IMExConsortium/pymex/wiki/pymex.xmlrecord.parser)
+* [serializer](https://github.com/IMExConsortium/pymex/wiki/pymex.xmlrecord.serializer)
 
 
 
