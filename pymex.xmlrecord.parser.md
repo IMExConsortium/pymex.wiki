@@ -28,4 +28,5 @@ Storage rules are composed of a series of key:value pairs that specify how to ex
 |  "reference" |  \"\<path\>\"\|null       | "reference":"/entrySet/entry/experimentList" | When set, the current value is retrieved from the dictionary along the path using the value of the current element as the key. |
 |  "ikey"      | \"\<element name\"\|\"@\<attribute name\>\"    | "ikey":"@id" | Specifies the element or attribute to use as the index key.|
 |  "wrapper"   |  true\|false         |  "wrapper":true  | Skips the current element and directly processes its children.          |
+|  "post"      | "\<string\>"         |  "post":"stconvert" | Points to application-specific method executed after parsing of the current element.| 
 
