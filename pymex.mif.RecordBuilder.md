@@ -21,5 +21,5 @@ _interactions_ are separated by lines starting with _#_. Parameters in **bold** 
 | _feature_  | **\<cvid(type)\>**<br>**\<short&nbsp;label\>**<br>\<name>| feature<br>MI:0118(mutation)<br>p.Ala34His| Adds a named feature of type specified by \<type\> parameter to the most recent molecule. |
 | _range_    | **\<start\>**<br>**\<end\>**| range<br>0<br>0<br><br>_or_<br><br>range<br>n<br>n<br><br>_or_<br><br>range<br>23<br>130|  Adds a range to the most recent feature. Unknown range is specified by `0 0`, N- and C-terminal positions are specified by, respectively, `n n` and `c c`  | 
 | _idmethod_ | **\<cvid(method)\>**<br>\<cvid(method)\><br>...| idmethod<br>MI:0396(predetermined)<br>MI:0113(western)| Adds one or more identification methods to the most recent molecule or feature.|
-|_seq_       |**\<sequence\>** \<newsequence\>                | seq<br>GIGAILKVLS TGLPALISWI KRKRQE<br><br>_or_<br><br>seq<br>K<br>R| Specifies sequence of the interactor or, if present within range block, its original and new sequence. |                 
+|_seq_       |**\<sequence\>** \<newsequence\>                | seq<br>GIGAILKVLSTGLPALISWI<br><br>_or_<br><br>seq<br>K<br>R| Specifies sequence of the interactor or, if present within range block, its original and new sequence. |                 
     
